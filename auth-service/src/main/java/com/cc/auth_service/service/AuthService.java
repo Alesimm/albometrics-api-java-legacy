@@ -64,7 +64,7 @@ public class AuthService {
                 .token(tokenGenerado)
                 .correo(request.getCorreo())
                 .rol(rol)
-                .mensaje("Autenticacion exitosa. Bienvenido al sistema CC Analytics.")
+                .mensaje("Autenticacion exitosa. Bienvenido al sistema AlboMetrics.")
                 .build();
     }
 }
